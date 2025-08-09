@@ -1,0 +1,22 @@
+{
+  "name": "Game of Life: Jeremy Edition",
+  "short_name": "Jeremy RPG",
+  "description": "A pixel-RPG life simulator where your real-life actions fuel your progress.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#3a8dd5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
